@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d0e13"/>
+      <stop offset="50%" stop-color="#090a0d"/>
+      <stop offset="100%" stop-color="#0d0b10"/>
+    </linearGradient>
+    <radialGradient id="glowL" cx="0%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#5ec0ff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#5ec0ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowR" cx="100%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#ff94b4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ff94b4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edgeBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5ec0ff" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#ff94b4" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="stripL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5ec0ff" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#7fd0ff" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="70%" stop-color="#ff94b4" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#ff94b4" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5ec0ff"/>
+      <stop offset="50%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#ff94b4"/>
+    </linearGradient>
+    <marker id="arrowR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#ff94b4"/>
+    </marker>
+    <marker id="arrowL" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 10 1 L 1 5 L 10 9 z" fill="#5ec0ff"/>
+    </marker>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.025" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="500" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1200" height="500" fill="url(#grid)"/>
+  <rect x="0" y="0" width="1200" height="500" fill="url(#glowL)"/>
+  <rect x="0" y="0" width="1200" height="500" fill="url(#glowR)"/>
+  <rect x="1" y="1" width="1198" height="498" fill="none" stroke="url(#edgeBorder)" stroke-width="1.5"/>
+  <rect x="1" y="0" width="2" height="500" fill="url(#stripL)"/>
+  <rect x="1197" y="0" width="2" height="500" fill="url(#stripL)"/>
+
+  <!-- Header -->
+  <g transform="translate(44, 30)">
+    <rect x="0" y="0" width="32" height="32" rx="7" fill="#141418" stroke="#2d2d35" stroke-width="1"/>
+    <polygon points="15,8 19,8 14,19 10,19" fill="#f6f6f7"/>
+    <polygon points="18,13 22,13 17,24 13,24" fill="#f6f6f7"/>
+    <text x="44" y="15" font-size="16" font-weight="700" fill="#f6f6f7">How Rift Works</text>
+    <text x="44" y="31" font-size="11.5" fill="#9a9aa8">Direct local Wi-Fi transfer  ·  Zero cloud  ·  Zero account  ·  Zero telemetry</text>
+  </g>
+  <g transform="translate(932, 33)">
+    <rect x="0" y="0" width="224" height="26" fill="#14141a" stroke="#2e2e3a" stroke-width="1"/>
+    <circle cx="15" cy="13" r="3.5" fill="#84e6ac"/>
+    <text x="27" y="17" font-size="11" font-weight="600" fill="#d8d8e4">v0.6.1 Win  ·  v0.6.0 Android</text>
+  </g>
+  <line x1="44" y1="80" x2="1156" y2="80" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+
+  <!-- COLUMN 1: WINDOWS -->
+  <g transform="translate(44, 104)">
+    <rect width="340" height="320" fill="#121216" fill-opacity="0.92" stroke="#2a2a34"/>
+    <rect width="340" height="3" fill="#5ec0ff"/>
+    <text x="18" y="30" font-size="11" font-weight="700" fill="#5ec0ff" letter-spacing="1.2">WINDOWS 10 / 11 (x64)</text>
+    <text x="18" y="50" font-size="15" font-weight="600" fill="#f6f6f7">Desktop Companion</text>
+
+    <g transform="translate(16, 70)">
+      <rect width="308" height="48" fill="#191920" stroke="#2b2b36"/>
+      <text x="12" y="20" font-size="12" font-weight="600" fill="#f2f2f7">Screen-Edge Portal</text>
+      <text x="12" y="37" font-size="10.5" fill="#9c9cab">Drag files to Right or Top edge (configurable)</text>
+    </g>
+    <g transform="translate(16, 130)">
+      <rect width="308" height="48" fill="#191920" stroke="#2b2b36"/>
+      <text x="12" y="20" font-size="12" font-weight="600" fill="#f2f2f7">Native Windows 11 Menu &amp; Share</text>
+      <text x="12" y="37" font-size="10.5" fill="#9c9cab">Top-level right-click verb + Share panel target</text>
+    </g>
+    <g transform="translate(16, 190)">
+      <rect width="308" height="48" fill="#191920" stroke="#2b2b36"/>
+      <text x="12" y="20" font-size="12" font-weight="600" fill="#f2f2f7">Flying-Card Animation</text>
+      <text x="12" y="37" font-size="10.5" fill="#9c9cab">Compact progress pill for large files (&gt;550 ms)</text>
+    </g>
+    <g transform="translate(16, 250)">
+      <rect width="308" height="50" fill="#161820" stroke="#2a3544"/>
+      <text x="12" y="20" font-size="12" font-weight="600" fill="#8fd0ff">Per-User Setup · No Admin</text>
+      <text x="12" y="37" font-size="10.5" fill="#9c9cab">Saves received files directly in Downloads\Rift</text>
+    </g>
+  </g>
+
+  <!-- ARROWS -->
+  <line x1="388" y1="242" x2="429" y2="242" stroke="url(#beam)" stroke-width="2" marker-end="url(#arrowR)"/>
+  <line x1="431" y1="286" x2="390" y2="286" stroke="#5ec0ff" stroke-width="2" marker-end="url(#arrowL)"/>
+  <text x="410" y="230" font-size="9" text-anchor="middle" fill="#b8b8c8">4×4 MiB</text>
+  <text x="410" y="306" font-size="9" text-anchor="middle" fill="#b8b8c8">GCM</text>
+
+  <!-- COLUMN 2: ENCRYPTED LAN -->
+  <g transform="translate(436, 104)">
+    <rect width="328" height="320" fill="#101116" fill-opacity="0.95" stroke="url(#edgeBorder)" stroke-width="1.2"/>
+    <text x="164" y="30" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="1.2">ENCRYPTED LOCAL WI-FI</text>
+    <text x="164" y="50" font-size="14" font-weight="600" fill="#dcdce8" text-anchor="middle">Never Leaves Your Network</text>
+
+    <g transform="translate(18, 70)">
+      <rect width="292" height="52" fill="#16161d" stroke="#2c2c38"/>
+      <circle cx="18" cy="26" r="5" fill="#84e6ac"/>
+      <text x="32" y="22" font-size="12" font-weight="600" fill="#f6f6f7">1. One-Time QR Pairing</text>
+      <text x="32" y="39" font-size="10.5" fill="#9c9cab">Shared 256-bit key stored on-device only</text>
+    </g>
+    <g transform="translate(18, 134)">
+      <rect width="292" height="52" fill="#16161d" stroke="#2c2c38"/>
+      <circle cx="18" cy="26" r="5" fill="#5ec0ff"/>
+      <text x="32" y="22" font-size="12" font-weight="600" fill="#f6f6f7">2. Automatic Reconnect</text>
+      <text x="32" y="39" font-size="10.5" fill="#9c9cab">Authenticated local discovery (UDP 41387)</text>
+    </g>
+    <g transform="translate(18, 198)">
+      <rect width="292" height="52" fill="#181922" stroke="#3c445c"/>
+      <circle cx="18" cy="26" r="5" fill="#ff94b4"/>
+      <text x="32" y="22" font-size="12" font-weight="600" fill="#ffffff">3. 4-Stream AES-256-GCM</text>
+      <text x="32" y="39" font-size="10.5" fill="#b4b4c6">Original quality · up to 2 GiB per file</text>
+    </g>
+    <g transform="translate(18, 262)">
+      <rect width="292" height="38" fill="#0d1814" stroke="#265441"/>
+      <text x="146" y="23" font-size="11.5" font-weight="600" fill="#84e6ac" text-anchor="middle">Loopback Bench: 71.4 MB/s (64 MiB / 0.896 s)</text>
+    </g>
+  </g>
+
+  <!-- ARROWS -->
+  <line x1="768" y1="242" x2="809" y2="242" stroke="url(#beam)" stroke-width="2" marker-end="url(#arrowR)"/>
+  <line x1="811" y1="286" x2="770" y2="286" stroke="#5ec0ff" stroke-width="2" marker-end="url(#arrowL)"/>
+  <text x="790" y="230" font-size="9" text-anchor="middle" fill="#b8b8c8">4×4 MiB</text>
+  <text x="790" y="306" font-size="9" text-anchor="middle" fill="#b8b8c8">GCM</text>
+
+  <!-- COLUMN 3: ANDROID -->
+  <g transform="translate(816, 104)">
+    <rect width="340" height="320" fill="#121216" fill-opacity="0.92" stroke="#2a2a34"/>
+    <rect width="340" height="3" fill="#ff94b4"/>
+    <text x="18" y="30" font-size="11" font-weight="700" fill="#ff94b4" letter-spacing="1.2">ANDROID 10+ (API 29–35)</text>
+    <text x="18" y="50" font-size="15" font-weight="600" fill="#f6f6f7">Lightweight 917 KiB APK</text>
+
+    <g transform="translate(16, 70)">
+      <rect width="308" height="48" fill="#191920" stroke="#2b2b36"/>
+      <text x="12" y="20" font-size="12" font-weight="600" fill="#f2f2f7">Share Sheet + Notch Portal</text>
+      <text x="12" y="37" font-size="10.5" fill="#9c9cab">Send from any app without opening Rift first</text>
+    </g>
+    <g transform="translate(16, 130)">
+      <rect width="308" height="48" fill="#191920" stroke="#2b2b36"/>
+      <text x="12" y="20" font-size="12" font-weight="600" fill="#f2f2f7">Background Sync &amp; Live Progress</text>
+      <text x="12" y="37" font-size="10.5" fill="#9c9cab">Foreground notifications show live MB/s speed</text>
+    </g>
+    <g transform="translate(16, 190)">
+      <rect width="308" height="48" fill="#191920" stroke="#2b2b36"/>
+      <text x="12" y="20" font-size="12" font-weight="600" fill="#f2f2f7">Swipe-Range Multi-Select</text>
+      <text x="12" y="37" font-size="10.5" fill="#9c9cab">Up to 50 photos, docs, audio, or folders per batch</text>
+    </g>
+    <g transform="translate(16, 250)">
+      <rect width="308" height="50" fill="#1e151a" stroke="#422a36"/>
+      <text x="12" y="20" font-size="12" font-weight="600" fill="#ffb0c8">Direct Auto-Save</text>
+      <text x="12" y="37" font-size="10.5" fill="#9c9cab">Saves straight to Downloads/Rift (no Save tap)</text>
+    </g>
+  </g>
+
+  <!-- Footer -->
+  <line x1="44" y1="446" x2="1156" y2="446" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+  <text x="600" y="476" font-size="11.5" fill="#888898" text-anchor="middle">github.com/yashpatil2005/rift-release  ·  Official Binary Releases  ·  Zero Cloud</text>
+</svg>
